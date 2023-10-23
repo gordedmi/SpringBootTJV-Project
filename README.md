@@ -11,5 +11,5 @@ V našem e-shopu s chladicimi zařízeními využíváme moderní technologie. N
 - **Využití Gitu** pro kontrolu verzí.
 
 Náš e-shop nabízí široký výběr chladicich zařízení a snaží se zajistit pohodlný nákup pro každého zákazníka.
-##
+## Koncepční Model Databáze
 ![model](./picture/model.jpg)
