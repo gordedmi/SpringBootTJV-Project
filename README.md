@@ -4,7 +4,7 @@ V našem e-shopu s chladicimi zařízeními využíváme moderní technologie. N
 
 ## Technologické vlastnosti:
 
-- **Klient-server architektura** s těmi doménovými typy.
+- **Klient-server architektura** s trěmi doménovými typy.
 - **Kompletní sada CRUD operací** pro správu sortimentu chladicich zařízení.
 - **Systém RESTful webových služeb** pro provoz e-shopu.
 - **Použití Data Transfer Objects (DTOs)** pro API.
@@ -26,23 +26,17 @@ Náš e-shop nabízí široký výběr chladicich zařízení a snaží se zajis
    - Klient otevře košík a potvrdí objednávku.
 ### 5. Odeslání recenze:
    - Po nákupu klient může zanechat recenzi k produktu.
+## Serverová část: Komplexní dotaz 
 
-   ## Popis Komplexního Dotazu v Serverové Části:
+### Popis:
+Tento komplexní dotaz je navržen tak, aby získal podrobné informace o konkrétním produktu, jeho recenzích a souvisejících objednávkách. Tento dotaz spojuje více tabulek a entit, aby poskytl ucelený pohled na produkt a související aktivity.
 
-### 1. Identifikace:
-   - Server přijme požadavek na získání seznamu osob, které dosud nebyly nalezeny. Identifikace se provádí na základě unikátního identifikátoru, například ID osoby.
+### 1. Dotaz na informace o produktu:
+   - Z tabulky "Produkty" se vybírá informace o konkrétním produktu, včetně jeho názvu, popisu, ceny a fotografií.
 
-### 2. Provedení dotazu:
-   - Server provádí komplexní dotaz v databázi. Tento dotaz spojuje více databázových tabulek, aby získal seznam osob s aktuálním stavem "nalezeno" nastaveným na "ne".
+### 2. Sběr recenzí:
+   - Server dotazuje tabulku "Recenze" na všechny recenze spojené s vybraným produktem, včetně hodnocení a textu recenze.
 
-### 3. Filtrace:
-   - Výsledky dotazu jsou filtrovány tak, aby zahrnovaly pouze osoby s požadovaným stavem "nalezeno".
+### 3. Získání informací o objednávkách:
+   - Server poté přistupuje k tabulce "Objednávky" pro informace o všech objednávkách spojených s vybraným produktem.
 
-### 4. Získání dat:
-   - Server získává informace o osobách, které odpovídají kritériím dotazu, jako jsou jméno, kontaktní údaje a další relevantní údaje z databáze.
-
-### 5. Generování odpovědi:
-   - Server strukturuje získané informace jako součást odpovědi klientovi. Tato odpověď může být ve vhodném formátu, například JSON nebo XML, a obsahuje detaily o osobách.
-
-### 6. Odeslání odpovědi:
-   - Server odesílá odpověď obsahující informace o osobách klientovi, který inicioval požadavek.
