@@ -16,27 +16,17 @@ Náš e-shop nabízí široký výběr chladicich zařízení a snaží se zajis
 
 ## Obchodní operace klienta:
 
-### 1. Přihlášení na e-shop:
+### Business Operace v Klientovi: Nákup v e-shopu 
    - Klient navštíví hlavní stránku a přihlásí se.
-### 2. Výběr chladícího zařízení:
    - Klient prochází katalog a vybírá produkt.
-### 3. Přidání produktu do košíku:
    - Klikne na tlačítko "Přidat do košíku" u vybraného produktu.
-### 4. Zadání objednávky:
    - Klient otevře košík a potvrdí objednávku.
-### 5. Odeslání recenze:
    - Po nákupu klient může zanechat recenzi k produktu.
 ## Serverová část: Komplexní dotaz 
 
 ### Popis:
 Tento komplexní dotaz je navržen tak, aby získal podrobné informace o konkrétním produktu, jeho recenzích a souvisejících objednávkách. Tento dotaz spojuje více tabulek a entit, aby poskytl ucelený pohled na produkt a související aktivity.
 
-### 1. Dotaz na informace o produktu:
-   - Z tabulky "Produkty" se vybírá informace o konkrétním produktu, včetně jeho názvu, popisu, ceny a fotografií.
-
-### 2. Sběr recenzí:
-   - Server dotazuje tabulku "Recenze" na všechny recenze spojené s vybraným produktem, včetně hodnocení a textu recenze.
-
-### 3. Získání informací o objednávkách:
-   - Server poté přistupuje k tabulce "Objednávky" pro informace o všech objednávkách spojených s vybraným produktem.
+### Dotaz na informace o produktu:
+   Jaký je název, popis, cena a obrázek specifického produktu, jaké recenze byly na tento produkt napsány včetně hodnocení a textu recenze, a jaké objednávky obsahují tento produkt, seřazené podle data objednávky?
 
