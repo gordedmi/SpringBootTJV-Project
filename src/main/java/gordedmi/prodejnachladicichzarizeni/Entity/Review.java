@@ -14,17 +14,15 @@ public class Review {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name = "recenze_key") // Если вы хотите использовать имя, как в вашей концептуальной схеме
     private Long id;
 
-    @Column(name = "hodnoceni") // Соответствует "rating" на вашей схеме
+    @Column(name = "rating")
     private Integer rating;
 
-    @Column(name = "text_recenze") // Соответствует "text" на вашей схеме
+    @Column(name = "text")
     private String text;
 
     @ManyToOne
-    @JoinColumn(name = "product_id", nullable = false) // Убедитесь, что в базе данных есть столбец с именем "product_id"
+    @JoinColumn(name = "product_id", nullable = false)
     private Product product;
-
 }

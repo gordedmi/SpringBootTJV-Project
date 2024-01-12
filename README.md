@@ -28,5 +28,5 @@ Náš e-shop nabízí široký výběr chladicich zařízení a snaží se zajis
 Tento komplexní dotaz je navržen tak, aby získal podrobné informace o konkrétním produktu, jeho recenzích a souvisejících objednávkách. Tento dotaz spojuje více tabulek a entit, aby poskytl ucelený pohled na produkt a související aktivity.
 
 ### Dotaz na informace o produktu:
-   Jaký je název, popis, cena a obrázek specifického produktu, jaké recenze byly na tento produkt napsány včetně hodnocení a textu recenze, a jaké objednávky obsahují tento produkt, seřazené podle data objednávky?
+   Jaký je název, popis, cena specifického produktu, jaké recenze byly na tento produkt napsány včetně hodnocení a textu recenze, a jaké objednávky obsahují tento produkt, seřazené podle data objednávky?
 

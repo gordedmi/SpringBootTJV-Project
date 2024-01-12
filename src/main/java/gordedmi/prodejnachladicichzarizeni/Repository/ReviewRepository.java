@@ -8,6 +8,5 @@ import java.util.List;
 
 @Repository
 public interface ReviewRepository extends JpaRepository<Review, Long> {
-    // Получение всех отзывов по идентификатору продукта
-    List<Review> findByProductId(Long productId);
+
 }
