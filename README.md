@@ -16,12 +16,9 @@ Náš e-shop nabízí široký výběr chladicich zařízení a snaží se zajis
 
 ## Obchodní operace klienta:
 
-### Business Operace v Klientovi: Nákup v e-shopu 
-   - Klient navštíví hlavní stránku a přihlásí se.
-   - Klient prochází katalog a vybírá produkt.
-   - Klikne na tlačítko "Přidat do košíku" u vybraného produktu.
-   - Klient otevře košík a potvrdí objednávku.
-   - Po nákupu klient může zanechat recenzi k produktu.
+### Business Operace v Klientovi: Přidání nového zákazníka.
+   - Tato operace umožní uživateli přidat nového zákazníka do archivu s existujícími informacemi (jméno, příjmení, adresa, email, telefoní čislo). Nejprve klient ověří, že zákazník se stejnými údaji již v serveru neexistuje. Pokud ne, klient pošle požadavek na přidání nového zákazníka.
+
 ## Serverová část: Komplexní dotaz 
 
 ### Popis:
